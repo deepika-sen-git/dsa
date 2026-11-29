@@ -51,18 +51,66 @@ public class LLStack {
     // public boolean isFull(){ Not required as LinkedLists have dynamic size
        
     // }
+
+
+    public void reverseStack(){
+        if(top==null){
+            return;
+        }
+        int temp = pop();
+        reverseStack();
+        pushAtBottomRecursive(temp);
+    }
+
+     public void pushAtBottomRecursive(int value) {
+        if (top == null) {
+            push(value);
+            return;
+        }
+        int temp = pop();
+        pushAtBottomRecursive(value);
+        push(temp);
+    }
+
+    public void display() {
+
+        if (top == null) {
+            System.out.println("No elements present");
+            return;
+        }
+        Node temp = top;
+        while (temp != null) {
+            System.out.println(temp.data);
+            temp = temp.next;
+        }
+    }
+
     public static void main(String[] args){
         LLStack stack  = new LLStack();
-        System.out.println(stack.isEmpty());//true
+        // System.out.println(stack.isEmpty());//true
         stack.push(10);
         stack.push(20);
         stack.push(30);
         stack.push(40);
-        System.out.println(stack.pop()); //40
-        System.out.println(stack.pop()); //30
+        // System.out.println(stack.pop()); //40
+        // System.out.println(stack.pop()); //30
         stack.push(50);
-        System.out.println(stack.peek());//50
-        System.out.println(stack.isEmpty());//false
-        
+        // System.out.println(stack.peek());//50
+        // System.out.println(stack.isEmpty());//false
+
+
+        stack.display();
+//         50
+// 40
+// 30
+// 20
+// 10
+        stack.reverseStack();
+        stack.display();
+//         10
+// 20
+// 30
+// 40
+// 50
     }
 }
