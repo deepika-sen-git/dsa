@@ -1,4 +1,4 @@
-package stacks;
+package stackss;
 
 public class Stack {
      private int[] arr;
