@@ -8,6 +8,24 @@ class Node {
     }
 }
 
+// Terminology	    Meaning
+// Node 	Individual element of a Linked List
+// Data	    Value stored inside a node
+// Next 	Reference to the next node
+// Head	    Reference to the first node
+// Tail 	Reference to the last node
+// Null     Indicates no next node/reference
+// Pointer	    General term for a reference to another node
+// Traversal	    Visiting nodes one by one
+// Insertion	    Adding a new node
+// Deletion	    Removing a node
+// Predecessor	    Previous node
+// Successor	    Next node
+// Current	    Node currently being processed
+// Temporary (temp)	    Reference used for traversal or intermediate operations
+// Length/Size	    Total number of nodes
+// Cycle/Loop	    A node links back to an earlier node
+
 public class LLInsertion {
 
     public static void main(String[] args) {
