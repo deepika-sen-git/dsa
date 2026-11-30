@@ -74,3 +74,4 @@ class ArrayQueue {
         System.out.println(q.peek()); // 20
     }
 }
+// Note: This is a basic linear queue. It intentionally does not reuse spaces created by dequeue; that is what our circular implementation will solve.
