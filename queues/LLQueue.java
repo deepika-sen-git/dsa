@@ -77,3 +77,8 @@ public class LLQueue {
         System.out.println(q.peek()); // 20
     }
 }
+// Important interview question: Why do we need both front and rear?
+
+// Because:
+// - Without rear, insertion at the end requires traversing the entire linked list: O(n).
+// - With rear, insertion becomes O(1).
